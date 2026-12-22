@@ -1,7 +1,5 @@
 # CRESCENT-CFM
 
-## CRESCENT-CFM
-
 **CRESCENT-CFM** is a repository developed to support the Community Fault Model
 ([CFM](https://cascadiaquakes.org/cfm/)) of the [CRESCENT
 project](https://cascadiaquakes.org/). 

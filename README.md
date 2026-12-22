@@ -27,7 +27,7 @@ The 3D meshes are provided as both GeoJSON and TSurf files (WGS 84 UTM10N):
 
 - `crescent_cfm_crustal 3d.geojson`
 
-- `crescent_cfm_crustal_3d_tsurfs.zip` (contains individual .ts files of all 3D fault surfaces)
+- `/tsurf/` directory contains individual .ts files of all 3D fault surface (additionally 3 plate interface .ts files are provided here as well)
 
 
 There are additional files in the `crescent_cfm_files` folder created for use in the CFM webviewer, but the ~1km resolution fault geometry files intended for most users of the CFM are the ones listed above.

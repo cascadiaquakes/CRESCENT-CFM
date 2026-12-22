@@ -1,30 +1,16 @@
 # CRESCENT-CFM
 
-**CRESCENT-CFM** is a repository developed to support the Community Fault Model
-([CFM](https://cascadiaquakes.org/cfm/)) of the [CRESCENT
-project](https://cascadiaquakes.org/). 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](license.txt)
+
+Data and tools for the CRESCENT Community Fault Model ([CFM](https://cascadiaquakes.org/cfm/)): vector GIS files of crustal fault traces and 3D surfaces, Cascadia plate boundary meshes, and scripts for building the model.
+
+**Viewer:** https://cfm.cascadiaquakes.org
+
+**Documentation:** https://cascadiaquakes.github.io/cfm-book/
 
 ---
 
-## For the latest published version of the CFM and its documentation, please visit and cite:
-
-Fildes, R., Amos, C., Roland, E., Streig, A., Bennett, S., Hatem, A., Ledeczi, A., Meigs, A., Styron, R., & Tobin, H. (2026). CRESCENT CFM: Cascadia Region Community Fault Model (Version 1.0) [Dataset]. Zenodo. [https://doi.org/10.5281/zenodo.25220621](https://doi.org/10.5281/zenodo.25220621)
-
-**Fault Model Visualization:**
-
-A 3D mapping web interface for visualizing fault surfaces and traces is accessible through the [CFM web interface](https://cfm.cascadiaquakes.org/).
-
----
-
-This **CRESCENT-CFM** repository is designed to provide data and tools for geoscientists, engineers and other stakeholders working with
-CFM data.
-
-The CRESCENT-CFM is licensed with a Creative Commons Attribution 4.0
-International license. This permissive open-data license allows for a variety
-of non-commercial and commercial uses, as long as attribution to the dataset
-creators is given. Please see the license.txt file for more information.
-
-## Repository Features
+## Features
 
 **Data Files** 
 
@@ -33,15 +19,15 @@ The fault geometry files are all are located in the `crescent_cfm_files` folder.
 
 The attributed fault traces are provided as both GeoJSON and Esri shapefiles (WGS 84):
 
-`crescent_cfm_crustal_traces.geojson`
+- `crescent_cfm_crustal_traces.geojson`
 
-`crescent_cfm_crustal_traces_shp.zip`
+- `crescent_cfm_crustal_traces_shp.zip`
 
 The 3D meshes are provided as both GeoJSON and TSurf files (WGS 84 UTM10N):
 
-`crescent_cfm_crustal 3d.geojson`
+- `crescent_cfm_crustal 3d.geojson`
 
-`crescent_cfm_crustal_3d_tsurfs.zip` (contains individual .ts files of all 3D fault surfaces)
+- `crescent_cfm_crustal_3d_tsurfs.zip` (contains individual .ts files of all 3D fault surfaces)
 
 
 There are additional files in the `crescent_cfm_files` folder created for use in the CFM webviewer, but the ~1km resolution fault geometry files intended for most users of the CFM are the ones listed above.
@@ -100,8 +86,15 @@ There are additional files in the `crescent_cfm_files` folder created for use in
 - *in-progress collaborative research by Natural Resources Canada and the GEM Foundation
 (Hobbs et al., *in prep*; Styron et al., *in prep*)*
 
+---
 
-## Contact and Support
+## License
+
+The CRESCENT-CFM data are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). This permissive open-data license allows a variety of non-commercial and commercial uses, as long as attribution to the dataset creators is given. See [license.txt](license.txt).
+
+---
+
+## Contacts
 
 For questions or assistance with the CFM or this repository, please refer to 
 the process below to ensure prompt support:
@@ -124,3 +117,20 @@ the process below to ensure prompt support:
    review it and respond as soon as possible.
 
 We're here to help with any questions or requests related to the CRESCENT-CFM!
+
+---
+
+## Acknowledgments
+
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/cascadiaquakes/.github/main/assets/crescent-circle.png" alt="CRESCENT Logo" width="150" />
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/cascadiaquakes/.github/main/assets/nsf-logo.png" alt="NSF Logo" width="450" />
+    </td>
+  </tr>
+</table>
+
+This project is supported by the National Science Foundation through the Cascadia Region Earthquake Science Center (CRESCENT), Cooperative Agreement EAR-2225286.

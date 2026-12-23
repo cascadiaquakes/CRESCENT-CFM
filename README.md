@@ -4,6 +4,11 @@
 
 Data and tools for the CRESCENT Community Fault Model ([CFM](https://cascadiaquakes.org/cfm/)): vector GIS files of crustal fault traces and 3D surfaces, Cascadia plate boundary meshes, and scripts for building the model.
 
+**For the latest published version of the CFM and its documentation, please visit and cite:**
+
+Fildes, R., Amos, C., Roland, E., Streig, A., Bennett, S., Hatem, A., Ledeczi, A., Meigs, A., Styron, R., & Tobin, H. (2026). CRESCENT CFM: Cascadia Region Community Fault Model (Version 1.0) [Dataset]. Zenodo. [https://doi.org/10.5281/zenodo.25220621](https://doi.org/10.5281/zenodo.25220621)
+
+
 **Viewer:** https://cfm.cascadiaquakes.org
 
 **Documentation:** https://cascadiaquakes.github.io/cfm-book/
@@ -25,7 +30,9 @@ The attributed fault traces are provided as both GeoJSON and Esri shapefiles (WG
 
 The 3D meshes are provided as both GeoJSON and TSurf files (WGS 84 UTM10N):
 
-- `crescent_cfm_crustal 3d.geojson`
+- `crescent_cfm_crustal_3d.geojson`
+
+- `crescent_cfm_crustal_3d_tsurfs.zip` (contains individual .ts files of all 3D fault surfaces)
 
 - `/tsurf/` directory contains individual .ts files of all 3D fault surface (additionally 3 plate interface .ts files are provided here as well)
 
@@ -58,7 +65,7 @@ There are additional files in the `crescent_cfm_files` folder created for use in
   al., 2018, created from data of uncertain provenance.
 
 
-*Plate Interface References:*
+*Plate interface references:*
 
 - Carbotte, S. M., Boston, B., Han, S., Shuck, B., Beeson, J., Canales, J. P.,
   ... & Gahlawat, R. (2024). Subducting plate structure and megathrust

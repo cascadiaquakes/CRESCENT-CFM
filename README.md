@@ -65,7 +65,7 @@ There are additional files in the `crescent_cfm_files` folder created for use in
   al., 2018, created from data of uncertain provenance.
 
 
-*Plate Interface References:*
+*Plate interface References:*
 
 - Carbotte, S. M., Boston, B., Han, S., Shuck, B., Beeson, J., Canales, J. P.,
   ... & Gahlawat, R. (2024). Subducting plate structure and megathrust
